@@ -1,0 +1,435 @@
+Yeh project kaafi bada hai (multiple pages + admin panel + booking system + login + PHP + MySQL + animations). Is liye ek hi response mein poora code fit nahi ho sakta. Is wajah se main is message mein index.html Part 1 de raha hoon, jo tum seedha VS Code mein paste kar sakte ho. Baad mein isi tarah CSS, JS, PHP aur baqi files complete karte jayenge.
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>ZAS Exotics | Luxury Car Showroom</title>
+
+<link rel="icon" type="image/png" href="images/Z.png">
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;800&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="loader">
+
+<img src="Z.png" class="loader-logo">
+
+<h2>ZAS EXOTICS</h2>
+
+</div>
+
+<header>
+
+<nav>
+
+<div class="logo">
+
+<img src="Z.png">
+
+<h2>ZAS EXOTICS</h2>
+
+</div>
+
+<ul>
+
+<li><a href="index.html" class="active">Home</a></li>
+
+<li><a href="companies.html">Companies</a></li>
+
+<li><a href="booking.html">Book Car</a></li>
+
+<li><a href="contact.html">Contact</a></li>
+
+<li><a href="login.html">Login</a></li>
+
+</ul>
+
+<div class="menu">
+
+<i class="fa-solid fa-bars"></i>
+
+</div>
+
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div class="overlay"></div>
+
+<div class="hero-content">
+
+<h3>WELCOME TO</h3>
+
+<h1>ZAS EXOTICS</h1>
+
+<p>
+
+Experience the world's most exclusive automobiles.
+Luxury isn't purchased...
+Luxury is reserved.
+
+</p>
+
+<a href="companies.html" class="btn">
+
+Explore Collection
+
+</a>
+
+</div>
+
+<div class="scroll">
+
+<i class="fa-solid fa-angle-down"></i>
+
+</div>
+
+</section>
+
+<section class="about">
+
+<div class="title">
+
+<h2>Luxury Beyond Imagination</h2>
+
+<p>
+
+ZAS Exotics is a premium destination for elite luxury
+vehicles. Every automobile is selected for those who
+expect perfection.
+
+</p>
+
+</div>
+
+<div class="about-grid">
+
+<div class="box">
+
+<i class="fa-solid fa-gem"></i>
+
+<h3>Premium Collection</h3>
+
+<p>
+
+Only the world's finest luxury brands.
+
+</p>
+
+</div>
+
+<div class="box">
+
+<i class="fa-solid fa-shield-halved"></i>
+
+<h3>Verified Cars</h3>
+
+<p>
+
+Every vehicle is professionally inspected.
+
+</p>
+
+</div>
+
+<div class="box">
+
+<i class="fa-solid fa-crown"></i>
+
+<h3>VIP Experience</h3>
+
+<p>
+
+Designed for elite buyers.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="featured">
+
+<div class="title">
+
+<h2>Luxury Brands</h2>
+
+<p>Select your dream manufacturer</p>
+
+</div>
+
+<div class="company-grid">
+
+<a href="bmw.html" class="company-card">
+
+<img src="BMW.jpeg">
+
+<h2>BMW</h2>
+
+</a>
+
+<a href="ford.html" class="company-card">
+
+<img src="F.jpeg">
+
+<h2>Ford Mustang</h2>
+
+</a>
+
+<a href="rolls.html" class="company-card">
+
+<img src="R.jpeg">
+
+<h2>Rolls Royce</h2>
+
+</a>
+
+<a href="mercedes.html" class="company-card">
+
+<img src="M.jpeg">
+
+<h2>Mercedes</h2>
+
+</a>
+
+<a href="tesla.html" class="company-card">
+
+<img src="T.jpeg">
+
+<h2>Tesla</h2>
+
+</a>
+
+<a href="lamborghini.html" class="company-card">
+
+<img src="L.jpeg">
+
+<h2>Lamborghini</h2>
+
+</a>
+
+<a href="porsche.html" class="company-card">
+
+<img src="P.jpeg">
+
+<h2>Porsche</h2>
+
+</a>
+
+<a href="pagani.html" class="company-card">
+
+<img src="iH.jpeg">
+
+<h2>Pagani</h2>
+
+</a>
+        <!-- Premium Bugatti Card -->
+        <a href="bugatti.html" class="company-card bugatti-card">
+
+            <div class="bugatti-glow"></div>
+
+            <img src="B.jpeg" alt="Bugatti">
+
+            <h2>BUGATTI</h2>
+
+            <p>
+                The Ultimate Hypercar Collection
+            </p>
+
+            <span>Exclusive</span>
+
+        </a>
+
+    </div>
+
+</section>
+
+<section class="experience">
+
+    <div class="experience-content">
+
+        <h2>Designed For Billionaires</h2>
+
+        <p>
+
+            Every automobile at ZAS Exotics represents
+            excellence, prestige and engineering perfection.
+            Experience handcrafted luxury with a buying
+            journey created exclusively for elite collectors.
+
+        </p>
+
+        <a href="booking.html" class="btn">
+            Reserve Your Dream Car
+        </a>
+
+    </div>
+
+</section>
+
+<section class="stats">
+
+    <div class="stat-box">
+
+        <h2>09+</h2>
+
+        <p>Luxury Brands</p>
+
+    </div>
+
+    <div class="stat-box">
+
+        <h2>12+</h2>
+
+        <p>Exclusive Models</p>
+
+    </div>
+
+    <div class="stat-box">
+
+        <h2>100%</h2>
+
+        <p>Luxury Experience</p>
+
+    </div>
+
+    <div class="stat-box">
+
+        <h2>24/7</h2>
+
+        <p>VIP Support</p>
+
+    </div>
+
+</section>
+
+<section class="cta">
+
+    <div class="overlay"></div>
+
+    <div class="cta-content">
+
+        <h2>Your Luxury Journey Starts Here</h2>
+
+        <p>
+
+            Explore the world's finest automobiles and
+            reserve your dream vehicle today.
+
+        </p>
+
+        <a href="companies.html" class="btn">
+            Explore Cars
+        </a>
+
+    </div>
+
+</section>
+
+<footer>
+
+    <div class="footer-container">
+
+        <div class="footer-logo">
+
+            <img src="Z.png" alt="ZAS Exotics">
+
+            <h2>ZAS EXOTICS</h2>
+
+            <p>
+
+                Luxury • Prestige • Excellence
+
+            </p>
+
+        </div>
+
+        <div class="footer-links">
+
+            <h3>Quick Links</h3>
+
+            <ul>
+
+                <li><a href="index.html">Home</a></li>
+
+                <li><a href="companies.html">Companies</a></li>
+
+                <li><a href="booking.html">Book Car</a></li>
+
+                <li><a href="contact.html">Contact</a></li>
+
+                <li><a href="login.html">Login</a></li>
+
+            </ul>
+
+        </div>
+
+        <div class="footer-contact">
+
+            <h3>Contact</h3>
+
+            <p>
+
+                <i class="fa-solid fa-envelope"></i>
+
+                adeefmalik4@gmail.com
+
+            </p>
+
+            <p>
+
+                <i class="fa-solid fa-phone"></i>
+
+                03277507576
+
+            </p>
+
+            <p>
+
+                <i class="fa-brands fa-instagram"></i>
+
+                @adeefsharafat______
+
+            </p>
+
+        </div>
+
+    </div>
+
+    <div class="copyright">
+
+        © 2026 ZAS Exotics | All Rights Reserved.
+
+    </div>
+
+</footer>
+
+<button id="topBtn">
+
+    <i class="fa-solid fa-arrow-up"></i>
+
+</button>
+
+<script src="script.js"></script>
+
+</body>
+</html>
